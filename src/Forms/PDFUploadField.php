@@ -34,7 +34,7 @@ class PDFUploadField extends UploadField
     public function __construct(
         $name,
         $title,
-        SS_List $items = null,
+        ?SS_List $items = null,
         $folderName = ''
     ) {
         parent::__construct(
