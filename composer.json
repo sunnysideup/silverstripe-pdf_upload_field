@@ -22,7 +22,7 @@
   "require": {
     "silverstripe/recipe-cms": "^4.0 || ^5.0"
   },
-  "extra": [],
+  "extra": {},
   "autoload": {
     "psr-4": {
       "Sunnysideup\\PdfUpload\\": "src/"
