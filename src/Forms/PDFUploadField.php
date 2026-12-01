@@ -2,10 +2,10 @@
 
 namespace Sunnysideup\PdfUpload\Forms;
 
+use SilverStripe\Model\List\SS_List;
 use SilverStripe\AssetAdmin\Forms\UploadField;
 use SilverStripe\Assets\Folder;
 use SilverStripe\Core\Config\Config;
-use SilverStripe\ORM\SS_List;
 
 /**
  * allow a pdf to be uploaded...
