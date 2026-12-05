@@ -8,13 +8,29 @@
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/pdf_upload_field/d/monthly)](https://packagist.org/packages/sunnysideup/pdf_upload_field)
 
 
-## Documentation
+## TL;DR
 
+Usage is as follows:
 
+```php
+<?php
+    PDFUploadField::create("MyFile", "Upload a PDF");
+```
 
- * [Developer Docs](docs/en/INDEX.md)
- * [User Guide](docs/en/userguide.md)
- * [API Docs](http://docs.ssmods.com/sunnysideup/pdf_upload_field/classes.xhtml)
+### Options
+
+You can set the PDF folder as the fourth parameter, like this:
+
+```php
+<?php
+    PDFUploadField::create("MyFile", "Upload a PDF", null, "my-folder");
+```
+Or you can set it in the yml configs:
+
+```yml
+PDFUploadField:
+  pdf_folder_name: 'pdf-folder-number-two'
+```
 
 
 ## Requirements
